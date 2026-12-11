@@ -236,6 +236,22 @@
       "groups": {
         "Shinjuku'sBest": "/proxy/api/mangadex/chapter/b92b7bab-aa27-4c2b-a438-fb4d331e1677"
       }
+    },
+        "107": {
+      "title": "Penniless",
+      "volume": "13",
+      "last_updated": "1796965364",
+      "groups": {
+        "Shinjuku'sBest": "/proxy/api/mangadex/chapter/599695e1-338c-46db-973a-73a18719ffb4"
+      }
+    },
+        "108": {
+      "title": "Vanishing Point",
+      "volume": "13",
+      "last_updated": "1796965364",
+      "groups": {
+        "Shinjuku'sBest": "/proxy/api/mangadex/chapter/6f0d4043-b9b7-43e3-bed9-b89c05ea356c"
+      }
     }
   }
 }
